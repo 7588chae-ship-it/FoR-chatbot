@@ -38,4 +38,9 @@ EXHIBIT_MODE = True
 
 # 4. AI 사용 표기
 #    이 앱을 AI 도구로 변형했다면 무엇을 어떻게 했는지 적습니다. 화면 맨 아래에 표시됩니다.
-AI_USE_NOTE = "본 실습 틀은 Claude Opus 5.5(Anthropic)로 제작하고 강의자가 검토했습니다. gemini를 사용하여 프롬프트를 생성하였으며, Claude로 글씨색·이미지 표시와 전시 모드 대화 기록 기능을 추가했습니다."                                # 예: "ChatGPT로 대화 상대 선택 버튼을 추가함"
+AI_USE_NOTE = (
+    "본 실습 틀은 Claude Opus 5.5 (Anthropic)로 제작하고 강의자가 검토했습니다. "
+    "챗봇 실시간 답변 생성에는 Google Gemini (gemini-3.5-flash-lite)를 사용했습니다. "
+    "Gemini 3.1 Pro (Google)로 프롬프트 생성·5차 수정, 데이터 보완 및 화면 개인화 문구를 작성했으며, "
+    "Claude Opus 5.5 (Anthropic)로 글씨색·이미지 표시, 전시 모드 대화 기록 기능 추가 및 데이터셋·README 초안 정리를 진행했습니다."
+)

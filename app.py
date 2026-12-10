@@ -312,7 +312,7 @@ if GREETING and not ss.messages:
     ss.messages.append({"role": "assistant", "content": GREETING})
 
 for m in ss.messages:
-    with st.chat_message(m["role"], avatar=BOT_AVATAR if m["role"] == "assistant" else None):
+    with st.chat_message(m["role"], avatar=BOT_AVATAR if m["role"] == "assistant" else USER_AVATAR):
         st.markdown(m["content"])
 
 # ✏️ 추천 질문 버튼
@@ -330,7 +330,7 @@ question = clicked or typed
 # ───────────────── 🔒 엔진 호출 (질문 → 답변) ─────────────────
 def ask(q):
     ss.messages.append({"role": "user", "content": q})
-    with st.chat_message("user"):
+    with st.chat_message("user", avatar=USER_AVATAR):
         st.markdown(q)
     with st.chat_message("assistant", avatar=BOT_AVATAR):
         try:
